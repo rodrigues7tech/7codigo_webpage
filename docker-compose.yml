@@ -5,5 +5,5 @@ services:
       dockerfile: Dockerfile
     container_name: 7codigo_webpage
     ports:
-      - "8080:80"
+      - "8089:80"
     restart: unless-stopped
